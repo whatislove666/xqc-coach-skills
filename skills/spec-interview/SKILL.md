@@ -18,7 +18,7 @@ If the user can't yet say what "good" looks like, or the thing is judged by feel
 3. Write `SPEC.md`: goal, users, core flows (numbered steps), rules, out of scope, open questions. Max 2 pages.
 4. Build one self-contained `mockups/index.html` with clickable versions of the core flows. Fake data, no backend. Iterate on it with the user until they say it feels right.
 5. Break the work into pieces that can each be built and checked on their own. Write them as a numbered list at the end of SPEC.md.
-6. Add the key decisions to BIBLE.md so every future session sees them.
+6. Add the key decisions to BIBLE.md, one line each under "decisions log", and fill "what this is" if it's empty.
 
 ## Rules
 

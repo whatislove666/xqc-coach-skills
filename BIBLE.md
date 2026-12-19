@@ -19,7 +19,7 @@ The 10 seconds that make someone want to keep going. Build and protect this befo
 ## style the model can actually pull off
 The look we chose and why it fits what the model renders well (Thariq's tip: pick a style the model can pull off, not the one it fails at).
 
-## mechanics and rules
+## mechanics (how it works)
 - ...
 
 ## words we use

@@ -5,7 +5,7 @@ description: Turns a messy, angry or vague request ("this menu is trash, fix it"
 
 # rage-translator
 
-Source of the idea: Lauren Tan on xQc's stream, 13 Dec 2026. She described a translator that rephrases your rant the way a real game developer would say it, and "keeps your idea intact".
+Source of the idea: on his 13 Dec 2026 stream xQc wanted to build himself "a translator" (VOD 4:58:20). Lauren Tan sent him a prompt for it: you just talk, it finds the words you don't know and rephrases you the way a real game developer would, and it "keeps... your idea intact. So that's the translator you want." (VOD 5:01:44)
 
 The rant is good input. It carries a lot of information about what the user feels. Your job is to keep all of it and make it executable.
 
@@ -24,6 +24,7 @@ what you said      → what it's called → the change → how we check it
 open questions (max 3):
 ...
 new words for you: [term]: [one line] (3 to 5 terms max)
+you might also want (max 2): ...
 ```
 
 7. Ask "run it?" and wait. Only start changing files after the user says yes, or says "just do it" in the original rant.
